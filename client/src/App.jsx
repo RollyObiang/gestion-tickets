@@ -3,6 +3,7 @@ import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom';
 import api from './api';
 import Navbar from './components/Navbar';
 import HomePage from './pages/HomePage';
+import ServicesPage from './pages/ServicesPage';
 import LoginPage from './pages/LoginPage';
 import RegisterPage from './pages/RegisterPage';
 import DashboardPage from './pages/DashboardPage';
@@ -66,6 +67,7 @@ export default function App() {
           <div className="page-content">
             <Routes>
               <Route path="/" element={<HomePage user={user} />} />
+              <Route path="/services" element={<ServicesPage />} />
               <Route
                 path="/dashboard"
                 element={user ? <DashboardPage /> : <Navigate to="/login" />}

@@ -38,6 +38,9 @@ export default function Footer() {
             <h4>Espace client</h4>
             <ul className="footer-links">
               <li>
+                <Link to="/services">Nos services</Link>
+              </li>
+              <li>
                 <Link to="/dashboard">Mes tickets</Link>
               </li>
               <li>
@@ -54,20 +57,26 @@ export default function Footer() {
 
           <div className="footer-col">
             <h4>Nos services</h4>
-            <ul className="footer-meta-list">
+            <ul className="footer-links">
               <li>
-                <CheckCircle2 size={15} />
-                <span>Support matériel &amp; postes</span>
+                <Link to="/services#materiel" className="footer-service-link">
+                  <CheckCircle2 size={15} />
+                  <span>Support matériel &amp; postes</span>
+                </Link>
               </li>
               <li>
-                <CheckCircle2 size={15} />
-                <span>Assistance logiciels &amp; accès</span>
+                <Link to="/services#logiciels" className="footer-service-link">
+                  <CheckCircle2 size={15} />
+                  <span>Assistance logiciels &amp; accès</span>
+                </Link>
               </li>
               <li>
-                <CheckCircle2 size={15} />
-                <span>Dépannage réseau &amp; Wi-Fi</span>
+                <Link to="/services#reseau" className="footer-service-link">
+                  <CheckCircle2 size={15} />
+                  <span>Dépannage réseau &amp; Wi-Fi</span>
+                </Link>
               </li>
-              <li>
+              <li className="footer-meta-inline">
                 <Clock size={15} />
                 <span>Lun – Ven : 08h00 à 18h00</span>
               </li>
